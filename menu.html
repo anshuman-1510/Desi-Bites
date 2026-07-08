@@ -42,79 +42,69 @@
   <div class="container">
     <div class="menu-filters reveal">
       <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
-      <button class="filter-btn" type="button" data-filter="veg" aria-pressed="false">Veg</button>
-      <button class="filter-btn" type="button" data-filter="nonveg" aria-pressed="false">Non Veg</button>
+      <button class="filter-btn" type="button" data-filter="soup" aria-pressed="false">Soup</button>
+      <button class="filter-btn" type="button" data-filter="snacks" aria-pressed="false">Snacks &amp; Starters</button>
       <button class="filter-btn" type="button" data-filter="chinese" aria-pressed="false">Chinese</button>
-      <button class="filter-btn" type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
-      <button class="filter-btn" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+      <button class="filter-btn" type="button" data-filter="mains" aria-pressed="false">Main Course</button>
+      <button class="filter-btn" type="button" data-filter="sides" aria-pressed="false">Rice, Dal &amp; Roti</button>
+      <button class="filter-btn" type="button" data-filter="drinks" aria-pressed="false">Desserts &amp; Drinks</button>
+      <button class="filter-btn" type="button" data-filter="hookah" aria-pressed="false">Hookah</button>
     </div>
 
-    <!-- VEG -->
-    <div class="menu-category" data-cat="veg">
-      <div class="menu-category-head"><h3>Veg Specials</h3><div class="rule"></div></div>
-      <div class="menu-grid reveal-stagger">
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=300&auto=format&fit=crop" alt="Paneer Lababdar" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Paneer Lababdar</h4><span class="price">₹240</span></div>
-            <p>Soft paneer cubes in a rich cashew-tomato gravy.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=300&auto=format&fit=crop" alt="Butter Naan" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Butter Naan</h4><span class="price">₹50</span></div>
-            <p>Tandoor-baked leavened bread brushed with butter.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=300&auto=format&fit=crop" alt="Dal Makhani" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Dal Makhani</h4><span class="price">₹190</span></div>
-            <p>Slow-simmered black lentils finished with cream.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=300&auto=format&fit=crop" alt="Veg Kofta" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Veg Kofta</h4><span class="price">₹220</span></div>
-            <p>Vegetable dumplings in a mildly spiced curry.</p>
-          </div>
-        </div>
+    <!-- SOUP -->
+    <div class="menu-category" data-cat="soup">
+      <div class="menu-category-head"><h3>Soup</h3><div class="rule"></div></div>
+      <div class="menu-list reveal-stagger">
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Tomato Soup</h4><span class="price">₹70</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Soup</h4><span class="price">₹60</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Hot &amp; Sour</h4><span class="price">₹80</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Manchow</h4><span class="price">₹90</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Soup</h4><span class="price">₹100</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Hot &amp; Sour</h4><span class="price">₹120</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Manchow</h4><span class="price">₹110</span></div>
       </div>
     </div>
 
-    <!-- NON VEG -->
-    <div class="menu-category" data-cat="nonveg">
-      <div class="menu-category-head"><h3>Non Veg Specials</h3><div class="rule"></div></div>
-      <div class="menu-grid reveal-stagger">
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=300&auto=format&fit=crop" alt="Butter Chicken" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="nonveg-dot"></span>Butter Chicken</h4><span class="price">₹280</span></div>
-            <p>Tandoor-grilled chicken in velvety tomato-butter gravy.</p>
-          </div>
+    <!-- SNACKS & STARTERS -->
+    <div class="menu-category" data-cat="snacks">
+      <div class="menu-category-head"><h3>Snacks &amp; Starters</h3><div class="rule"></div></div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Quick Bits</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Roasted Papad</h4><span class="price">₹10</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Fry Papad</h4><span class="price">₹12</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Masala Papad</h4><span class="price">₹20</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Peanut Masala</h4><span class="price">₹50</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>French Fry</h4><span class="price">₹80</span></div>
         </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=300&auto=format&fit=crop" alt="Chicken Biryani" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="nonveg-dot"></span>Chicken Biryani</h4><span class="price">₹260</span></div>
-            <p>Basmati rice layered with spiced chicken and saffron.</p>
-          </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Veg Snacks</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Pakora</h4><span class="price">₹70</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Onion Pakora</h4><span class="price">₹80</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Pakora</h4><span class="price">₹130</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Tandoori Aloo</h4><span class="price">₹120</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Tikka</h4><span class="price">₹150</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Hara Bhara Kabab</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Dragon Roll</h4><span class="price">₹180</span></div>
         </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=300&auto=format&fit=crop" alt="Tandoori Platter" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="nonveg-dot"></span>Tandoori Platter</h4><span class="price">₹350</span></div>
-            <p>Assorted tandoor-fired kebabs and chicken tikka.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?q=80&w=300&auto=format&fit=crop" alt="Mutton Curry" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="nonveg-dot"></span>Mutton Curry</h4><span class="price">₹320</span></div>
-            <p>Slow-cooked mutton in a robust onion-tomato masala.</p>
-          </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Non-Veg Snacks</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Chili Boneless</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Chili Bone</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Lollypop (4pc)</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Pakora</h4><span class="price">₹170</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Tikka</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken 65</h4><span class="price">₹170</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Lemon Garlic Chicken</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Desi Spl. Chicken Cheese Kabab</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Desi Spl. Chicken Aangar Sholey Kabab</h4><span class="price">₹180</span></div>
         </div>
       </div>
     </div>
@@ -122,82 +112,198 @@
     <!-- CHINESE -->
     <div class="menu-category" data-cat="chinese">
       <div class="menu-category-head"><h3>Chinese</h3><div class="rule"></div></div>
-      <div class="menu-grid reveal-stagger">
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?q=80&w=300&auto=format&fit=crop" alt="Veg Fried Rice" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Veg Fried Rice</h4><span class="price">₹180</span></div>
-            <p>Wok-tossed rice with garden vegetables and soy.</p>
-          </div>
+      <div class="menu-list reveal-stagger">
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Chili (Dry)</h4><span class="price">₹150</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Manchurian (Dry)</h4><span class="price">₹150</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Baby Corn Crispy</h4><span class="price">₹180</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Mushroom Chilly</h4><span class="price">₹210</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Chilly</h4><span class="price">₹160</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Chowmein</h4><span class="price">₹90</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Chowmein</h4><span class="price">₹120</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Egg Chowmein</h4><span class="price">₹110</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Egg Chowmein</h4><span class="price">₹160</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Chowmein</h4><span class="price">₹150</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Manchurian (Gravy)</h4><span class="price">₹150</span></div>
+        <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Manchurian</h4><span class="price">₹160</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Manchurian</h4><span class="price">₹180</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Mix Noodles (Non-Veg)</h4><span class="price">₹210</span></div>
+        <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Singapuri Noodles</h4><span class="price">₹190</span></div>
+      </div>
+    </div>
+
+    <!-- MAIN COURSE -->
+    <div class="menu-category" data-cat="mains">
+      <div class="menu-category-head"><h3>Indian Main Course</h3><div class="rule"></div></div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Veg</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Butter Masala</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Do Pyaza</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Malai Kofta</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Spicy</h4><span class="price">₹230</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Kadhai</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Handi</h4><span class="price">₹230</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Lababdar</h4><span class="price">₹210</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Tikka Masala</h4><span class="price">₹240</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Matar Paneer</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Palak Paneer</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Lasuniya</h4><span class="price">₹210</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Punjabi</h4><span class="price">₹240</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Shahi Paneer</h4><span class="price">₹200</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Aloo Kashmiri</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Banarsi Aloo Dum</h4><span class="price">₹140</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mushroom Do Pyaza</h4><span class="price">₹180</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mushroom Butter Masala</h4><span class="price">₹210</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mushroom Babycorn Masala</h4><span class="price">₹240</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mix Veg</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Keema Kasturi</h4><span class="price">₹200</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Desi Spl. Thali</h4><span class="price">₹120</span></div>
         </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?q=80&w=300&auto=format&fit=crop" alt="Momos" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Momos</h4><span class="price">₹150</span></div>
-            <p>Steamed dumplings with house-made chilli chutney.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1612927601601-6638404737ce?q=80&w=300&auto=format&fit=crop" alt="Chilli Chicken" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="nonveg-dot"></span>Chilli Chicken</h4><span class="price">₹230</span></div>
-            <p>Wok-tossed chicken in a tangy soy-chilli glaze.</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=300&auto=format&fit=crop" alt="Manchurian" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Veg Manchurian</h4><span class="price">₹190</span></div>
-            <p>Crisp vegetable balls in a savoury Indo-Chinese sauce.</p>
-          </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Non-Veg</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Butter Masala</h4><span class="price">₹230</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Do Pyaza</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Kadhai</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Tikka Butter Masala</h4><span class="price">₹280</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Tandoori Butter Masala</h4><span class="price">₹300</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Lababdar</h4><span class="price">₹230</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Dehati</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Kali Mirch</h4><span class="price">₹260</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Handi / Balti</h4><span class="price">₹220</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Kashmiri</h4><span class="price">₹280</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Kasta</h4><span class="price">₹230</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Pariwarik</h4><span class="price">₹420</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Murg Mashallam</h4><span class="price">₹500</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Mutton Dehati</h4><span class="price">₹320</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Mutton Bhunna</h4><span class="price">₹300</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Mutton Do Pyaza</h4><span class="price">₹270</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Mutton Stew</h4><span class="price">₹270</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Anda Curry</h4><span class="price">₹90</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Anda Masala</h4><span class="price">₹110</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Anda Bhurji</h4><span class="price">₹80</span></div>
         </div>
       </div>
     </div>
 
-    <!-- DESSERTS -->
-    <div class="menu-category" data-cat="desserts">
-      <div class="menu-category-head"><h3>Desserts</h3><div class="rule"></div></div>
-      <div class="menu-grid reveal-stagger">
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1606471191009-63994c53433b?q=80&w=300&auto=format&fit=crop" alt="Gulab Jamun" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Gulab Jamun</h4><span class="price">₹90</span></div>
-            <p>Warm milk dumplings soaked in cardamom syrup.</p>
-          </div>
+    <!-- RICE, DAL, ROTI -->
+    <div class="menu-category" data-cat="sides">
+      <div class="menu-category-head"><h3>Rice, Dal &amp; Roti</h3><div class="rule"></div></div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Rice</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Steam Rice</h4><span class="price">₹60</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Zeera Rice</h4><span class="price">₹80</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Pallaw</h4><span class="price">₹100</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Kashmiri Pallaw</h4><span class="price">₹150</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Veg Biryani</h4><span class="price">₹150</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Chicken Biryani</h4><span class="price">₹160</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Hyderabadi Chicken Biryani</h4><span class="price">₹240</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Hyderabadi Mutton Biryani</h4><span class="price">₹280</span></div>
+          <div class="menu-list-row"><h4><span class="nonveg-dot"></span>Anda Biryani</h4><span class="price">₹130</span></div>
         </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=300&auto=format&fit=crop" alt="Rasmalai" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Rasmalai</h4><span class="price">₹110</span></div>
-            <p>Soft paneer discs in chilled, saffron-scented milk.</p>
-          </div>
+        <p class="menu-note">Veg Biryani is listed as ₹1150 on our current printed menu — shown here as ₹150, please confirm with staff before ordering.</p>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Dal</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Dal Fry</h4><span class="price">₹60</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Dal Tadka</h4><span class="price">₹80</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Punjabi Tadka</h4><span class="price">₹110</span></div>
+        </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Rotiyan</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Tawa Roti</h4><span class="price">₹8</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Tandoori Roti</h4><span class="price">₹12</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Tandoori Butter Roti</h4><span class="price">₹15</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Naan</h4><span class="price">₹30</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Butter Naan</h4><span class="price">₹35</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Lachha Paratha</h4><span class="price">₹30</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Masala Lachha Paratha</h4><span class="price">₹35</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Onion Lachha Paratha</h4><span class="price">₹35</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Aloo Paratha</h4><span class="price">₹40</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Paneer Paratha</h4><span class="price">₹50</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Missi Roti</h4><span class="price">₹30</span></div>
         </div>
       </div>
     </div>
 
-    <!-- DRINKS -->
+    <!-- DESSERTS & DRINKS -->
     <div class="menu-category" data-cat="drinks">
-      <div class="menu-category-head"><h3>Drinks</h3><div class="rule"></div></div>
-      <div class="menu-grid reveal-stagger">
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1571805341302-66f0f9ee2c95?q=80&w=300&auto=format&fit=crop" alt="Masala Chaas" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Masala Chaas</h4><span class="price">₹60</span></div>
-            <p>Spiced buttermilk, served chilled.</p>
-          </div>
+      <div class="menu-category-head"><h3>Desserts &amp; Drinks</h3><div class="rule"></div></div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Dessert</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Vanilla</h4><span class="price">₹40</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Vanilla with Hot Chocolate</h4><span class="price">₹60</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Butterscotch</h4><span class="price">₹45</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Gulab Jamun Delight</h4><span class="price">₹60</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Gulab Jamun</h4><span class="price">₹25</span></div>
         </div>
-        <div class="menu-item">
-          <img src="https://images.unsplash.com/photo-1546171753-97d7676e4602?q=80&w=300&auto=format&fit=crop" alt="Mango Lassi" loading="lazy" decoding="async">
-          <div class="menu-item-body">
-            <div class="menu-item-top"><h4><span class="veg-dot"></span>Mango Lassi</h4><span class="price">₹90</span></div>
-            <p>Thick yoghurt blended with seasonal mango.</p>
-          </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Tea / Coffee</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Tea</h4><span class="price">₹15</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Spl. Tea</h4><span class="price">₹25</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Hot Coffee</h4><span class="price">₹35</span></div>
+        </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Beverages</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Cold Drink</h4><span class="price">₹25</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mazza</h4><span class="price">₹30</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Packed Drinking Water</h4><span class="price">MRP</span></div>
+        </div>
+      </div>
+
+      <div class="menu-subgroup">
+        <span class="menu-subhead">Mocktail</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Virgin Mojito</h4><span class="price">₹70</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Blue Lagoon</h4><span class="price">₹70</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Green Apple Mojito</h4><span class="price">₹80</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Mountain Mojito</h4><span class="price">₹110</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Nojito</h4><span class="price">₹100</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Fruit Punch</h4><span class="price">₹120</span></div>
+          <div class="menu-list-row"><h4><span class="veg-dot"></span>Fresh Lime Soda</h4><span class="price">₹80</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOOKAH -->
+    <div class="menu-category" data-cat="hookah">
+      <div class="menu-category-head"><h3>Hookah</h3><div class="rule"></div></div>
+      <div class="menu-list reveal-stagger">
+        <div class="menu-list-row"><h4>Single Flavours <span style="color:var(--text-muted); font-weight:400; font-size:13px; margin-left:6px;">(high fever, two apple, paan, orange, grape, kiwi, chocolate)</span></h4><span class="price">₹350</span></div>
+        <div class="menu-list-row"><h4>Mixed Flavours <span style="color:var(--text-muted); font-weight:400; font-size:13px; margin-left:6px;">(mint+paan, kiwi+watermelon, orange+grape, chocolate+honey)</span></h4><span class="price">₹450</span></div>
+        <div class="menu-list-row"><h4>Red Live Hookah</h4><span class="price">₹490</span></div>
+        <div class="menu-list-row"><h4>Rocket Hookah</h4><span class="price">₹550</span></div>
+      </div>
+      <div class="menu-subgroup" style="margin-top:34px;">
+        <span class="menu-subhead">Combo Hookah Party</span>
+        <div class="menu-list reveal-stagger">
+          <div class="menu-list-row"><h4>Hookah + ½ French Fry + Cold Drink</h4><span class="price">₹550</span></div>
+          <div class="menu-list-row"><h4>Hookah + French Fry + 2 Cold Drinks</h4><span class="price">₹650</span></div>
+          <div class="menu-list-row"><h4>Hookah + French Fry + 4 Cold Drinks</h4><span class="price">₹750</span></div>
         </div>
       </div>
     </div>
 
     <div style="text-align:center; margin-top:40px;">
-      <a href="#" class="btn btn--maroon">Download Full Menu (PDF)</a>
+      <a href="Desi-Bites-Menu.pdf" class="btn btn--maroon" download="Desi-Bites-Menu.pdf">Download Full Menu (PDF)</a>
     </div>
   </div>
 </section>

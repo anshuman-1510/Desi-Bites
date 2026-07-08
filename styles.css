@@ -553,6 +553,63 @@ h1, h2, h3, h4 {
 .menu-category-head .rule { flex: 1; height: 1px; background: linear-gradient(90deg, var(--gold), transparent); }
 
 /* ============================================
+   MENU — LIST STYLE (large item counts)
+   ============================================ */
+.menu-subgroup { margin-bottom: 34px; }
+.menu-subgroup:last-child { margin-bottom: 0; }
+.menu-subhead {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  background: var(--maroon);
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px 40px;
+}
+.menu-list-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px dashed rgba(122,16,22,0.16);
+}
+.menu-list-row h4 {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  color: var(--charcoal);
+  display: flex;
+  align-items: center;
+  line-height: 1.35;
+}
+.menu-list-row .price {
+  font-family: var(--font-body);
+  font-weight: 700;
+  color: var(--maroon);
+  font-size: 20px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.menu-note {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-top: 14px;
+}
+@media (max-width: 720px) {
+  .menu-list { grid-template-columns: 1fr; }
+}
+
+/* ============================================
    ABOUT PAGE EXTRAS
    ============================================ */
 .timeline { max-width: 720px; margin: 0 auto; }
